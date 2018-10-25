@@ -21,4 +21,4 @@ placeVehicle O(1) + put in HashMap
 
 Spot: removeVehicle(vehicle: Vehicle)
 
-      LookUp HashMap()
+- LookUp HashMap()
